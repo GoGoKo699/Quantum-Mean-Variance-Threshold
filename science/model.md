@@ -8,7 +8,7 @@ The important word is *uniform*. One can choose the same alphabet containing a z
 
 ## Bounded amplitude ingredient
 
-For a known function g taking values in [0,1], append a flag rotated so the chance of 1 conditional on X equals g(X). Let ψ be the prepared vector, Π the flag projector and a=E g(X). The product of reflections G=(2|ψ⟩⟨ψ|−I)(I−2Π) has cosine 1−2a on the participating plane, by direct decomposition into good and bad components. A controlled reflection about ψ uses a preparation, controlled reflection about zero, and unpreparation. Only the middle operation needs control.
+For a known function g taking values in [0,1], append a flag rotated so the chance of 1 conditional on X equals g(X). Let ψ be the prepared vector, Π the flag projector and a=E g(X). The product of reflections G=(2|ψ⟩⟨ψ|−I)(I−2Π) has cosine 1−2a on the participating plane, by direct decomposition into good and bad components. To implement a controlled reflection about ψ, first unprepare ψ, apply the controlled reflection about zero, then prepare ψ again. Only the middle operation needs control.
 
 For d ≥ 2 set α=π/(d+1) and c=cos α. Prepare clock amplitudes b_r=√(2/(d+1)) sin(rα), for r=1,…,d. Apply G to the data controlled on r ≥ j for each j from 1 to d. Measure the clock in the sine basis with entries √(2/(d+1)) sin(jrα). Report (1−cos(jα)/c)/2. This costs at most 2d+1 sampler calls.
 
