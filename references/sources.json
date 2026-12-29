@@ -1,0 +1,22 @@
+[
+ {
+  "title": "Quantum Speedups for Stochastic Optimization with Heavy-Tailed Noise",
+  "url": "https://arxiv.org/abs/2607.25492"
+ },
+ {
+  "title": "Quadratic Speed-up in Infinite Variance Quantum Monte Carlo",
+  "url": "https://arxiv.org/abs/2401.07497"
+ },
+ {
+  "title": "Quantum Heavy-Tail Debiasing",
+  "url": "https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/tree/6aac743a73a32ae691ff7611ac38919729a9aad6"
+ },
+ {
+  "title": "Bounded Unbiased Amplitude Estimation",
+  "url": "https://github.com/GoGoKo699/Bounded-Unbiased-Amplitude-Estimation/blob/231feac78ac96e59fd95b4bb678fecea9652e6ab/science/variance-proof.md"
+ },
+ {
+  "title": "Quantum Computation and Quantum Information",
+  "url": "https://assets.cambridge.org/97811070/02173/toc/9781107002173_toc.pdf"
+ }
+]
