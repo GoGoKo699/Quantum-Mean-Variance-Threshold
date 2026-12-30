@@ -1,6 +1,6 @@
 # Reproduce the finite checks
 
-Use Python 3.11 or later from the repository root. The script uses the standard library.
+Use Python 3.10 or later from the repository root. The script uses the standard library.
 
 ~~~sh
 python3 verification/check.py
