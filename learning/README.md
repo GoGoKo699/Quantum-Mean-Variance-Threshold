@@ -2,6 +2,10 @@
 
 ## From the source to the problem
 
+Use Yassine Hamoudi’s [*Quantum Algorithms for the Monte Carlo Method*](https://yassine-hamoudi.github.io/files/other/PhDthesis.pdf#page=28), Université de Paris doctoral thesis (2021), §§3.2–3.3 and 4.2. The marked probability in Theorem 3.2.1 becomes our shell mass q. Each rotation preserves the normalized good direction. Theorem 3.2.3 assumes positive mass. Ask how a clock can enforce that promise without knowing q. Theorem 3.3.1 gives a probability guarantee, while the [sampling lemma](../science/positive-reading.md) needs an exact zero and a gap above it. For a two-site clock a positive reading has probability q and the multiplier is one. Longer clocks separate these two roles.
+
+### Further reading on the scalar construction
+
 Michael A. Nielsen and Isaac L. Chuang, [*Quantum Computation and Quantum Information*](https://assets.cambridge.org/97811070/02173/toc/9781107002173_toc.pdf), 10th anniversary edition.
 
 Use §§5.2, 6.1.3 and 6.3 to view a success probability as a rotation on a two-dimensional subspace. In our notation the cosine of the product-of-reflections eigenphase is 1−2a. The measurement uses a sine basis and a calibrated cosine because exact unbiasedness matters even on very rare events. For example, at d=2 the clock is Bernoulli. Only growing clocks supply the needed reduction in second moment.
@@ -32,7 +36,7 @@ The first stage translates amplitudes and moments into one bounded-shell estimat
 
 **M10 · How does calibration work?** Remove the cosine attenuation from the mean. [Exact mean, variance and oracle access](../science/model.md)
 
-**M11 · Which variance bound is essential?** Recover the factor a that vanishes on empty shells. [Exact mean, variance and oracle access](../science/model.md)
+**M11 · Which variance bound is essential?** Recover the factor a that vanishes on empty shells and relate the first positive reading to the chance of starting [conditional search](../science/positive-reading.md). [Exact mean, variance and oracle access](../science/model.md)
 
 ### Narrative and innovation
 
@@ -72,6 +76,6 @@ The first stage translates amplitudes and moments into one bounded-shell estimat
 
 **M29 · Which term gives the attainable rate?** Evaluate the first large alternative above threshold. [Why every stopping rule pays on the same zero sampler](../science/proof.md)
 
-**M30 · What is the sharp scope?** Combine the two proofs while keeping uniformity and unbiasedness explicit. [Why every stopping rule pays on the same zero sampler](../science/proof.md)
+**M30 · What is the sharp scope?** Compare the scalar optimum with the [vector threshold](../science/positive-reading.md#the-vector-threshold). Explain why the obstruction survives embedding and why the scalar precision exponent can change. [Why every stopping rule pays on the same zero sampler](../science/proof.md)
 
 [Overview](../README.md) · [Research sources](../references/RELATED_WORK.md) · [Finite checks](../verification/check.py)

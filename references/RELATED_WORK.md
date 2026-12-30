@@ -8,7 +8,13 @@
 
 The added ingredients here are the tail allocation for a second output moment and the common-null summation over stopping times. Neither the sine clock nor multilevel randomization is introduced here.
 
+## Estimating a vector contribution
+
+[Brassard, Høyer, Mosca and Tapp, Theorem 3](https://arxiv.org/pdf/quant-ph/0005055#page=8) treat amplification with unknown positive probability. [Senge, §10.31.3](https://arxiv.org/abs/2612.01141v1) already uses amplification and conditional averaging in a bounded-error algorithm. The [vector centering lemma](https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing/blob/6aac743a73a32ae691ff7611ac38919729a9aad6/science/debiasing.md#a-robust-sample-center) controls the effect of an unknown mean. Here the first spectral gap of the inherited clock lets us start exact conditional search safely, keep the reading as its weight and bound all trials together. This yields the [vector threshold](../science/positive-reading.md).
+
 ## Educational source
+
+Yassine Hamoudi, [*Quantum Algorithms for the Monte Carlo Method*](https://yassine-hamoudi.github.io/files/other/PhDthesis.pdf), doctoral thesis, Université de Paris, 2021. Sections 3.2–3.3 and 4.2 cover amplification, probability estimation and access. For the original scalar route see also
 
 Michael A. Nielsen and Isaac L. Chuang, [*Quantum Computation and Quantum Information*](https://assets.cambridge.org/97811070/02173/toc/9781107002173_toc.pdf), 10th anniversary edition. See the [bridge](../learning/README.md) for the sections and notation.
 

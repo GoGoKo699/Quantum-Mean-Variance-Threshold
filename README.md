@@ -12,11 +12,18 @@ Measure five pilot samples and center on their median. Estimate the smaller dyad
 
 Both preparations and inverses count. The cost is an expectation with potentially unbounded stopping time. Ideal value arithmetic and exact rotations are assumed. The threshold need not apply to a biased estimate or to a guarantee only on the p-th error moment.
 
+## What changes for vectors?
+
+The same 4/3 threshold holds for Euclidean error uniformly over dimension. At p = 3/2, one random shell, a sine clock and a fresh conditional vector give an exactly unbiased estimate with mean-square error at most ε² in O(ε⁻²) expected calls. One can still do better for scalars.
+
+The [positive-reading lemma](science/positive-reading.md) explains how the clock pays for rare conditional draws and never starts a search on an empty shell. [Quantum Heavy-Tail Debiasing](https://github.com/GoGoKo699/Quantum-Heavy-Tail-Debiasing) supplies robust vector centering and develops the dimension-dependent rates.
+
 ## Read the argument
 
 1. [Exact mean, variance and oracle access](science/model.md)
 2. [Estimating all scales without scanning the tail](science/construction.md)
 3. [Why every stopping rule pays on the same zero sampler](science/proof.md)
+4. [From a scalar clock to an exact conditional vector](science/positive-reading.md)
 
 [Learning route and 30 milestones](learning/README.md) · [Sources and scope](references/RELATED_WORK.md) · [Reading guide](llms.txt)
 
@@ -26,9 +33,10 @@ Run [the test program](verification/check.py) from the repository root with Pyth
 
 ~~~sh
 python3 -B verification/check.py
+python3 -B verification/check_trigger.py
 ~~~
 
-The test reconstructs the clock distribution, checks zero and unit amplitudes, and compares dyadic cost growth on both sides of 4/3. Finite examples do not certify a stopping-time lower bound.
+The [conditional sampling test](verification/check_trigger.py) checks masses down to 10⁻⁴⁰, the trigger cost and the direction of the good state. The original test reconstructs the clock distribution, checks zero and unit amplitudes, and compares dyadic cost growth on both sides of 4/3. Finite examples do not certify a stopping-time lower bound.
 
 ## Purpose and contact
 
